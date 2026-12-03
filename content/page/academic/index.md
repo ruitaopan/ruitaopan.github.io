@@ -42,6 +42,8 @@ A Wafer Defect Detection Method Based on Hard Example Mining for IC Manufacturin
 
 ## Publications
 
+Bing Han, **Ruitao Pan**, Yumin Chen, Peixin Hong, Weiyuan Liu, Chenxi Wang, Zhibin Zhao*, Zhi Zhai, "Ada-VNNs: Adaptive Equivariance for Vector Neural Networks," in *European Conference on Computer Vision (ECCV)*, 2026, pp. 647–664. [[DOI]](https://doi.org/10.1007/978-3-032-37435-6_35)
+
 **Ruitao Pan**, Chenxi Wang*, Bing Han, Xinyu Zhang, Zhi Zhai, Jinxin Liu, Naijin Liu, Xuefeng Chen, "M²Former: Enhancing RT-DETR for Event-Based Space Object Detection," *IEEE Transactions on Geoscience and Remote Sensing (TGRS)*, 2025. [[Project]](https://iamie-vision.github.io/M2Former/)
 
 Bing Han, **Ruitao Pan**, Xinyu Zhang, Chenxi Wang, Zhi Zhai, Zhibin Zhao*, Xuefeng Chen, "Learning Upright and Forward-Facing Object Poses using Category-level Canonical Representations," in *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, 2025. [[Project]](https://iamie-vision.github.io/upright-forward-facing/)
