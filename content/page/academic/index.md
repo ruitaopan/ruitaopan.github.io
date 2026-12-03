@@ -28,7 +28,7 @@ B.Eng. in Intelligent Manufacturing Engineering<br>
 
 ## Research Areas
 
-Space situational awareness (object detection & pose estimation), neuromorphic (event-based) vision.
+Computer Vision, Event-based Vision, Deep Learning
 
 ---
 
